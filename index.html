@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Qinthafa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <ul>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#pendidikan">Pendidikan</a></li>
+                <li><a href="#keterampilan">Keterampilan</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+        
+        <section id="profil" class="profile-section">
+    <img src="foto-web.jpg" alt="Foto Profil" class="profile-image">
+    <div class="bio">
+        <h1 class="heading" id="typewriter"></h1>
+        <p>
+            Hello world! Saya Qinthafa Treza Aimar dengan NIM 124140155, dari Tangerang Selatan yang tertarik pada dunia desain, 
+            web security, dan teknologi. Di waktu senggang, saya suka bermain game dan mencoba hal-hal baru yang bisa mengasah kreativitas.
+        </p>
+    </div>
+        </section>
+
+
+        <section id="pendidikan">
+            <h2 class="heading">Pendidikan</h2>
+            <ul>
+                <li><h3>SDN PUSPIPTEK</h3></li>
+                <li><h3>SMPN 8 Tangerang Selatan</h3></li>
+                <li><h3>SMAN 2 Tangerang Selatan</h3></li>
+            </ul>
+        </section>
+        
+        <section id="keterampilan">
+            <h2 class="heading">Keterampilan</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kategori</th>
+                        <th>Keterampilan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bahasa Pemrograman</td>
+                        <td>HTML, CSS, C++</td>
+                    </tr>
+                    <tr>
+                        <td>Desain</td>
+                        <td>Figma, Canva</td>
+                    </tr>
+                    <tr>
+                        <td>Games</td>
+                        <td>Valorant, Red Dead Redemption 2, CS2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="kontak">
+            <h2 class="heading">Kontak</h2>
+            <ul>
+                <li><h3>+6282113161402</h3></li>
+                <li><h3>qinthafatreza@gmail.com</h3></li>
+                <li>
+                    <h3>
+                        <a href="https://instagram.com/im_qinta" target="_blank" class="ig-link">@im_qinta</a>
+                    </h3></li>
+            </ul>
+        </section>
+    </div>
+
+    <script>
+        const text = "Qinthafa Treza Aimar";
+        let index = 0;
+        function typeEffect() {
+            if (index < text.length) {
+                document.getElementById("typewriter").innerHTML += text.charAt(index);
+                index++;
+                setTimeout(typeEffect, 100);
+            }
+        }
+        typeEffect();
+    </script>
+</body>
+</html>
